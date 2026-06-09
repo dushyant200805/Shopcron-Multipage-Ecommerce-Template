@@ -1,0 +1,268 @@
+/* ==========================
+
+    Project Name : shopcron
+    Author Name : Lucid Themeslab
+    Store Link : https://www.templatemonster.com/store/lucid_themeslab/
+    Version : 1.0.0
+
+===============================*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"');
+
+:root{
+    --primefont: "Inter", sans-serif;
+    --secondfont:  "Philosopher", sans-serif;;
+    --tertiaryfont: "Shrikhand", serif;
+}
+[data-shopcron-theme ="light"] {
+
+    --body-bg: #fff;
+    --head-bg: #f5f5f5;
+    --banner-bg: 122, 185, 232;
+    --prime-bg: #002522;
+    --alt-bg: #262626;
+    --card-bg: #f7f7f7b2;
+    --card-alt-bg: #373737;
+    --card-alt-bg2: #6e7071;
+    --dark-bg: #29323C;
+    --input-bg: #ffffff;
+    --icon-bg: #000000;
+    --icon-alt-bg:#002522;
+    --footer-bg: #f3f1f1;
+    --footer-copy-bg: #e3e3e3;
+    --clr: #fff;
+
+    --nav-text: #151515;
+    --nav-alt-text:#151515;
+    --white-text: #ffffff;
+    --prime-text: #5a5a5a;
+    --head-text: #151515;
+    --para-text: #333333;
+    --icon-text: #faf6f6;
+    --head-alt-text: #fff;   
+    --para-alt-text: #575757; 
+
+    --input-text: #111111;
+    --footer-text: #151515;
+    --footer-copy-text: #151515;
+
+    --prime-btn: #272727;
+    --prime-btn-2: #ffffff;
+    --prime-btn-text: #ffffff;
+    --prime-btn-text-2: #151515;
+    --prime-btn-border: #ffffff;
+    --prime-btn-border2: #002522;
+
+    --input-border: #494948;
+    --prime-border: #b9b9b9;
+    --light-border: #707072;
+
+}
+
+[data-shopcron-theme ="dark"] { 
+    --body-bg: #030303;
+    --head-bg: #1e1e1e;
+    --banner-bg: 72, 110, 150;
+    --prime-bg: #002522;
+    --alt-bg: #262626;
+    --card-bg: #727475d2;
+    --card-alt-bg: #373737;
+    --card-alt-bg2: #50565A;
+    --dark-bg: #1A1F24;
+    --input-bg: #000000;
+    --icon-bg: #ffffff;
+    --icon-alt-bg: #002522;
+    --footer-bg: #161616;
+    --footer-copy-bg: #0e0d0d;
+
+    --nav-text: #f0f0f0;
+    --nav-alt-text: #ffffff;
+    --white-text: #ffffff;
+    --prime-text: #615f5f;
+    --head-text: #ffffff;
+    --para-text: #e4e4e4;
+    --icon-text: #000000;
+    --head-alt-text: #ffffff;
+    --para-alt-text: #6e7071;
+    --input-text: #f0f0f0;
+    --footer-text: #ffffff;
+    --footer-copy-text: #e8e8e8;
+
+     --prime-btn: #272727;
+    --prime-btn-2: #ffffff;
+    --prime-btn-text: #ffffff;
+    --prime-btn-text-2: #151515;
+    --prime-btn-border: #ffffff;
+    --prime-btn-border2: #002522;
+
+    --input-border: #3c3c3c;
+    --prime-border: #303030;
+    --light-border: #3c3c3c;
+}
+
+
+.body-bg {
+    background-color: var(--body-bg) !important;
+}
+
+.head-bg {
+    background-color: var(--head-bg) !important;
+}
+.head-bg-trans{
+    background: transparent;
+}
+
+.banner-bg {
+    background-color: var(--banner-bg) !important;
+}
+
+.prime-bg {
+    background-color: var(--prime-bg) !important;
+}
+
+.alt-bg {
+    background-color: var(--alt-bg) !important;
+}
+.card-bg {
+    background-color: var(--card-bg) !important;
+}
+.dark-bg {
+    background-color: var(--dark-bg) !important;
+}
+.card-alt-bg {
+    background-color: var(--card-alt-bg) !important;
+}
+
+.input-bg {
+    background-color: var(--input-bg) !important;
+}
+
+.icon-bg {
+    background-color: var(--icon-bg) !important;
+}
+
+.footer-bg {
+    background-color: var(--footer-bg) !important;
+}
+
+.footer-copy-bg {
+    background-color: var(--footer-copy-bg) !important;
+}
+
+.nav-text {
+    color: var(--nav-text) !important;
+}
+.icon-text {
+    color: var(--icon-text) !important;
+}
+
+.white-text {
+    color: var(--white-text) !important;
+}
+
+.prime-text {
+    color: var(--prime-text) !important;
+}
+
+.head-text {
+    color: var(--head-text) !important;
+}
+
+.para-text {
+    color: var(--para-text) !important;
+}
+
+.head-alt-text {
+    color: var(--head-alt-text) !important;
+}
+
+.para-alt-text {
+    color: var(--para-alt-text) !important;
+}
+
+.input-text {
+    color: var(--input-text) !important;
+}
+.input-border{
+    border: 1px solid var(--input-border) !important;
+}
+.footer-text {
+    color: var(--footer-text) !important;
+}
+
+.footer-copy-text {
+    color: var(--footer-copy-text) !important;
+}
+
+.prime-btn {
+    background-color: var(--prime-btn) !important;
+    color: var(--prime-btn-text) !important; 
+    border: 1px solid var(--light-border) !important;
+}
+
+.prime-btn:hover {
+    background-color: var(--prime-btn-2) !important;
+    color: var(--prime-btn-text-2) !important; 
+     border: 1px solid var(--light-border) !important;
+}
+
+.prime-outline-btn {
+    background-color: transparent !important;
+    color: var(--prime-btn-text2) !important; 
+    text-transform: capitalize !important;
+    border: unset;
+}
+
+.prime-outline-btn:hover {
+    background-color: var(--prime-btn) !important;
+    color: var(--prime-btn-text) !important; 
+}
+
+.prime-outline-btn2 {
+    background-color: transparent;
+    color: var(--prime-btn-text); 
+    text-transform: capitalize;
+    border: unset;
+}
+
+.prime-outline-btn2:hover {
+    background-color: var(--prime-btn);
+    color: var(--prime-btn-text); 
+}
+
+.prime-border {
+    border-color: var(--prime-border) !important;
+} 
+
+.light-border {
+    border-color: var(--light-border) !important;
+}
+.prime-font {
+    font-family: var(--primefont) !important;
+}
+.second-font {
+    font-family: var(--secondfont) !important;
+}
+.tertiary-font {
+    font-family: var(--tertiaryfont) !important;
+}
+.backgound-blur{
+       backdrop-filter: blur(10px);
+}
+.fs-7{
+    font-size: 15px;
+}
+.fs-8{
+    font-size: 18px;
+}
+.fs-9{
+    font-size: 12px;
+}
+.fs-10{
+    font-size: 65px;
+}
+.py-6{
+    padding: 120px 0;
+}
+.py-7{
+    padding:140px 0 !important;
+}
